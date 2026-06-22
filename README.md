@@ -61,7 +61,7 @@ mkdir -p docs/Dashboard
 # Cross-link from CLAUDE.md / AGENTS.md "Where to look"
 ```
 
-For HarnessStack-managed repos there is an embedding playbook tailored for factory agents: [`docs/sendbox/toHarnessFactory/from-dashboard-embedding-playbook.md`](docs/sendbox/toHarnessFactory/from-dashboard-embedding-playbook.md).
+For HarnessStack-managed repos there is an embedding playbook tailored for factory agents: [`docs/sendbox/toAgent/toHarnessFactory/from-dashboard-embedding-playbook.md`](docs/sendbox/toAgent/toHarnessFactory/from-dashboard-embedding-playbook.md).
 
 ## When to use
 
